@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+   
+<head>
+    <style>
+    *{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: Arial, Helvetica, Sans-serif;
+}
+
+ body{
+    height: 100vh;
+    background: white;
+ }
+
+ .overlay{
+     width: 100%;
+     height: 100vh;
+     background: rgba(0, 0, 0, 0.6);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ }
+.popup{
+     width: 380px;
+     background: white;
+     border-radius: 10px;
+     overflow: hidden;
+     box-shadow: 0 8px 25px rgba(0, 0, 0, .4);
+}
+
+.popup-header{
+  height: 150px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.warning-icon{
+   width: 70px;
+   height: 70px;
+   background: white;
+   color: gray;
+   font-size: 40px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   clip-path: polygon(50% 0% 100% 100%, 0% 100%);
+}
+
+.popup-body{
+    padding: 30px;
+}
+
+.popup-body p{
+    color: gray;
+    font-size: 28px;
+    line-height: 1.6;
+}
+
+.popup-footer{
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    padding: 20px 30px;
+}
+
+.popup-footer button{
+    border: none;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.cancel-btn{
+    color: red;
+}
+
+.oprn-btn{
+    color: red;
+}
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+     content="width=device-width, initial-scale=1.0">
+    <title>APK Warning popup</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+    
+<!-- Background -->
+ <div class="overlay">
+
+    <!-- Popup Card -->
+     <div class="popup">
+
+        <!-- Top Red Section -->
+         <div class="popup-header">
+            <div class="Warning-icon">  </div>
+         </div>
+
+         <!-- Message -->
+          <div class="popup-body">
+            <p>
+                This APK file might contain unsafe content. Make sure you trust the sender before you open and install it.</p>
+
+                <!-- Buttons -->
+                 <div class="popup-footer">
+                    <button
+       class="cancle-btn">Cancle</button>
+       <button class="open-btn">open</button>
+                 </div>
+                 
+          </div>
+                                                           
+  
+    <script>
+let x = '20'
+let y = 20
+
+if (x===y) {
+    console.log(true)
+}else {
+    console.log(false)
+}
+
+if (2 >= 10) {
+    console.log('2 is greater than 10')
+} else if (2 <= 10) {
+    console.log('2 is less than 10')
+} else {
+    console.log(false)
+}
+
+let day = "Monday";
+
+switch (day) {
+    case "Monday" :
+    console.log("Start of the work week!");
+    break;
+
+
+    case "Friday":
+        console.log("The weekend is almost here!");
+        break;
+        case "Saturday":
+            console.log("The weekend is finally here")
+            break;
+            case "Sunday":
+                console.log("It's the weekend! Time to relax. ");
+                break;
+                default:
+                    console.log("Just a regular weekday.")
+}
+
+      const student = { name:'Temple', age:25, state:'Imo state', height:5.5 }
+      console.log(student[0])
+console.log(student.name)
+
+if (1 > 10) {
+console.log('Ten is greater');
+
+} else {
+    console.log('Ten is less');
+}
+ </script>
+
+</body>
+</html>

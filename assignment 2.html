@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: rgba(243, 98, 98, 0.767);
+    }
+    /* Main Box */
+    .contact-box{
+        width: 800px;
+        background: rgb(235, 235, 240);
+        padding: 40px;
+        box-shadow: 
+        0 20px 30px rgb(231, 230, 238),
+        0 30px 60px rgba(238, 237, 243, 0.902);
+    }
+
+    h1{
+        text-align: center;
+        color: rgb(235, 233, 240);
+        margin-bottom: 40px;
+        font-size: 48px;
+        font-weight: bold;
+    }
+
+    /* Input Area */
+    .input-box{
+        display: flex;
+        align-items: center;
+        border-bottom: 2px solid rgba(237, 235, 249, 0.909);
+        margin-bottom: 35px;
+        padding-bottom: 10px;
+    }
+
+    .input-box i{
+        color:rgb(208, 207, 215);
+        margin-right: 15px;
+        font-size: 20px;
+    }
+
+    .input-box input,
+    .input-box textarea{
+        width: 100%;
+        border: none;
+        outline: none;
+        background: transparent;
+        color: rgb(82, 9, 252);
+        font-size: 18px;
+    }
+
+    .textarea-box{
+        align-items: flex-start;
+    }
+
+    .textarea-box textarea{
+        height: 180px;
+        resize: none;
+        padding-top: 5px;
+    }
+
+    /* Button */
+    button{
+        display: block;
+        margin: 30px auto o;
+        width: 180px;
+        height: 55px;
+        border: none;
+        border-radius: 50px;
+        background: rgb(235, 5, 5);
+        color: rgb(229, 230, 231);
+        font-size: 18px;
+        cursor: pointer;
+        transition: .3s;
+    }
+
+    button:hover{
+        transform: translateY(-3px);
+        box-shadow: 0 8px 15px rgba(220, 139, 10, 0.5);
+    }
+    </style>
+        
+    </body>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contect form</title>
+       <!-- Font Awesome Icons -->
+     <link rel="stylesheet"
+
+     href="https//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+     <link rel="stylesheet" href="sheet.css">
+</head>
+<body>
+ <div class="container">
+    <div class="container-box">
+        <h1>CONTACT FORM</h1>
+        <form>
+
+            <div class="input-box">
+                <i class="fas fa-user"></i>
+                <input type="text"
+    placeholder="Enter Your Name">
+            </div>
+            <div class="input-box">
+                <i class="fas 
+    fa-paper-plane"></i>
+                       <input type="email"        
+placeholder="Enter Your Email">
+            </div>
+
+            <div class="input-box
+textarea-box"> 
+<i class="fas fa-envelope"></i>
+Your Message</textarea>
+            </div>
+            <button type="submit">SUBMIT</button>
+        </form>
+        
+    </div>
+
+ </div>
+     
+</body>
+</html>

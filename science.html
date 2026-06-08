@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Grader</title>
+</head>
+<body>
+    
+
+    <h2>Exam Grader</h2>
+
+    <button onclick="gradeExam()">Check Grade</button>
+
+<script>
+function gradeExam() {
+let score = Number(prompt("Enter your score:"));
+let grade;
+
+switch (true) {
+    case (score >= 70 && score <= 100):
+        grade = "A";
+        break;
+case (score >= 60):
+    grade = "B";
+    break;
+
+    case (score >= 50):
+        grade = "C"
+ break;
+
+ case (score >= 45):
+    grade = "D"
+ break;
+
+ case (score >= 40):
+    grade = "E";
+ break;
+
+ default:
+    grade = "Invalid score";
+}
+
+alert("Your Grade is:" + grade);
+}
+
+</script>
+
+
+</body>
+</html>
